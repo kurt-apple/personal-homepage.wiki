@@ -1,2 +1,2 @@
-[Music](music.youtube.com)
-[Goofing Off](youtube.com)
+* [Music](music.youtube.com)
+* [Goofing Off](www.youtube.com)
